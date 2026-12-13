@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img">
+  <defs>
+    <linearGradient id="sky-cove" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6cfae"/>
+      <stop offset=".55" stop-color="#f1a887"/>
+      <stop offset="1" stop-color="#7fb5ad"/>
+    </linearGradient>
+    <linearGradient id="sea-cove" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f8e88"/>
+      <stop offset="1" stop-color="#1d4b4e"/>
+    </linearGradient>
+    <radialGradient id="glow-cove">
+      <stop offset="0" stop-color="#ffd28a" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffd28a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain-cove" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-cove)"/>
+  <circle cx="840" cy="300" r="239.20000000000002" fill="url(#glow-cove)"/>
+  <circle cx="840" cy="300" r="92" fill="#ffe1a8" opacity=".95"/>
+  <path d="M -60 940 L -60 520.0 C 34.3 520.0, 34.3 475.6, 128.6 475.6 C 222.9 475.6, 222.9 430.1, 317.1 430.1 C 411.4 430.1, 411.4 480.2, 505.7 480.2 C 600.0 480.2, 600.0 420.1, 694.3 420.1 C 788.6 420.1, 788.6 486.7, 882.9 486.7 C 977.1 486.7, 977.1 496.9, 1071.4 496.9 C 1165.7 496.9, 1165.7 520.0, 1260.0 520.0 L 1260 940 Z" fill="#6f9d94" opacity="0.55"/><path d="M -60 940 L -60 565.0 C 34.3 565.0, 34.3 543.6, 128.6 543.6 C 222.9 543.6, 222.9 526.6, 317.1 526.6 C 411.4 526.6, 411.4 505.8, 505.7 505.8 C 600.0 505.8, 600.0 497.3, 694.3 497.3 C 788.6 497.3, 788.6 524.6, 882.9 524.6 C 977.1 524.6, 977.1 539.9, 1071.4 539.9 C 1165.7 539.9, 1165.7 565.0, 1260.0 565.0 L 1260 940 Z" fill="#3f7470" opacity="0.7"/>
+  <rect x="-20" y="600" width="1240" height="340" fill="url(#sea-cove)"/>
+  <path d="M 580 620 q 48 -7 97 0 t 97 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.24"/><path d="M 439 651 q 48 -7 96 0 t 96 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.11"/><path d="M 576 705 q 120 -7 239 0 t 239 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.27"/><path d="M -51 718 q 116 -7 233 0 t 233 0" fill="none" stroke="#eef4e6" stroke-width="2.4" opacity="0.14"/><path d="M 704 737 q 65 -7 129 0 t 129 0" fill="none" stroke="#eef4e6" stroke-width="2.5" opacity="0.23"/><path d="M 336 815 q 51 -7 102 0 t 102 0" fill="none" stroke="#eef4e6" stroke-width="1.9" opacity="0.21"/><path d="M 476 821 q 62 -7 123 0 t 123 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.18"/><path d="M -48 898 q 49 -7 99 0 t 99 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.22"/><path d="M 815 912 q 64 -7 129 0 t 129 0" fill="none" stroke="#eef4e6" stroke-width="1.3" opacity="0.12"/><path d="M 170 861 q 89 -7 178 0 t 178 0" fill="none" stroke="#eef4e6" stroke-width="2.2" opacity="0.16"/><path d="M 408 972 q 56 -7 113 0 t 113 0" fill="none" stroke="#eef4e6" stroke-width="2.0" opacity="0.13"/><path d="M -19 982 q 51 -7 101 0 t 101 0" fill="none" stroke="#eef4e6" stroke-width="2.6" opacity="0.23"/><path d="M 251 938 q 62 -7 124 0 t 124 0" fill="none" stroke="#eef4e6" stroke-width="1.5" opacity="0.24"/>
+  <g transform="translate(640 608)">
+      <path d="M -70 30 L 80 30 L 58 52 L -48 52 Z" fill="#163c3f"/>
+      <path d="M -2 28 L -2 -62 L 58 24 Z" fill="#f5e7cc" opacity=".92"/>
+      <path d="M -8 28 L -8 -48 L -58 24 Z" fill="#e8d3b4" opacity=".8"/>
+      <path d="M -2 -62 L 44 30" stroke="#163c3f" stroke-width="3"/>
+    </g>
+  <path d="M -40 940 L -40 551.0082762385719 C 140 523.2892497605644, 300 608.7831188924611, 470 662 C 432 704, 352 764, 296 940 Z" fill="#123a3d" opacity=".96"/>
+  <path d="M 70 648 L 108.08000000000001 701.76 L 85.9936 699.52 L 101.2256 733.12 L 80.6624 729.76 L 90.944 760 L 49.056 760 L 59.337599999999995 729.76 L 38.7744 733.12 L 54.0064 699.52 L 31.919999999999995 701.76 Z" fill="#123a3d" opacity="0.9"/>
+  <rect width="1200" height="900" filter="url(#grain-cove)" opacity=".55"/>
+</svg>

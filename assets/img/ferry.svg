@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img">
+  <defs>
+    <linearGradient id="sky-ferry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2f4a"/>
+      <stop offset=".55" stop-color="#3a5673"/>
+      <stop offset="1" stop-color="#8a7a8e"/>
+    </linearGradient>
+    <linearGradient id="sea-ferry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c5066"/>
+      <stop offset="1" stop-color="#0e2433"/>
+    </linearGradient>
+    <radialGradient id="glow-ferry">
+      <stop offset="0" stop-color="#d9c9a8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#d9c9a8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain-ferry" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="71"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-ferry)"/>
+  <circle cx="900" cy="230" r="145.6" fill="url(#glow-ferry)"/>
+  <circle cx="900" cy="230" r="56" fill="#f6e7c8" opacity=".95"/>
+  <path d="M -60 940 L -60 510.0 C 34.3 510.0, 34.3 476.3, 128.6 476.3 C 222.9 476.3, 222.9 448.9, 317.1 448.9 C 411.4 448.9, 411.4 416.4, 505.7 416.4 C 600.0 416.4, 600.0 435.4, 694.3 435.4 C 788.6 435.4, 788.6 453.7, 882.9 453.7 C 977.1 453.7, 977.1 477.7, 1071.4 477.7 C 1165.7 477.7, 1165.7 510.0, 1260.0 510.0 L 1260 940 Z" fill="#3d5568" opacity="0.6"/><path d="M -60 940 L -60 570.0 C 34.3 570.0, 34.3 533.9, 128.6 533.9 C 222.9 533.9, 222.9 530.3, 317.1 530.3 C 411.4 530.3, 411.4 535.7, 505.7 535.7 C 600.0 535.7, 600.0 511.5, 694.3 511.5 C 788.6 511.5, 788.6 524.4, 882.9 524.4 C 977.1 524.4, 977.1 550.0, 1071.4 550.0 C 1165.7 550.0, 1165.7 570.0, 1260.0 570.0 L 1260 940 Z" fill="#263d4d" opacity="0.8"/>
+  <rect x="-20" y="600" width="1240" height="340" fill="url(#sea-ferry)"/>
+  <path d="M 372 620 q 97 -7 194 0 t 194 0" fill="none" stroke="#eef4e6" stroke-width="1.5" opacity="0.28"/><path d="M 402 652 q 102 -7 203 0 t 203 0" fill="none" stroke="#eef4e6" stroke-width="2.5" opacity="0.11"/><path d="M -48 707 q 42 -7 83 0 t 83 0" fill="none" stroke="#eef4e6" stroke-width="1.7" opacity="0.24"/><path d="M 304 709 q 50 -7 100 0 t 100 0" fill="none" stroke="#eef4e6" stroke-width="2.2" opacity="0.20"/><path d="M 144 794 q 59 -7 119 0 t 119 0" fill="none" stroke="#eef4e6" stroke-width="1.5" opacity="0.16"/><path d="M 173 837 q 46 -7 91 0 t 91 0" fill="none" stroke="#eef4e6" stroke-width="1.7" opacity="0.12"/><path d="M 106 847 q 118 -7 237 0 t 237 0" fill="none" stroke="#eef4e6" stroke-width="2.5" opacity="0.19"/><path d="M 771 843 q 120 -7 239 0 t 239 0" fill="none" stroke="#eef4e6" stroke-width="2.2" opacity="0.20"/><path d="M 385 870 q 45 -7 91 0 t 91 0" fill="none" stroke="#eef4e6" stroke-width="1.8" opacity="0.12"/><path d="M 712 938 q 36 -7 72 0 t 72 0" fill="none" stroke="#eef4e6" stroke-width="1.2" opacity="0.11"/><path d="M 322 1017 q 107 -7 214 0 t 214 0" fill="none" stroke="#eef4e6" stroke-width="1.9" opacity="0.16"/><path d="M 804 964 q 47 -7 94 0 t 94 0" fill="none" stroke="#eef4e6" stroke-width="1.7" opacity="0.10"/><path d="M 17 1084 q 138 -7 276 0 t 276 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.16"/>
+  <g transform="translate(760 600)">
+      <path d="M -110 40 L 110 40 L 86 70 L -86 70 Z" fill="#0e2834"/>
+      <rect x="-70" y="-8" width="140" height="46" fill="#e9dcc4" opacity=".9"/>
+      <rect x="-46" y="-36" width="92" height="30" fill="#e9dcc4" opacity=".85"/>
+      <rect x="-60" y="2" width="14" height="12" fill="#f4d79a" opacity="0.5"/><rect x="-30" y="2" width="14" height="12" fill="#f4d79a" opacity="0.6"/><rect x="0" y="2" width="14" height="12" fill="#f4d79a" opacity="0.7"/><rect x="30" y="2" width="14" height="12" fill="#f4d79a" opacity="0.8"/>
+      <rect x="-8" y="-58" width="6" height="22" fill="#0e2834"/>
+      <path d="M -4 -56 L 26 -48 L -4 -40 Z" fill="#d2b483"/>
+      <path d="M -130 82 q 50 10 100 0 t 100 0" stroke="#f4d79a" stroke-width="2" fill="none" opacity=".45"/>
+    </g>
+  <path d="M -40 940 L -40 551.5896048792638 C 140 536.556027054321, 300 610.8455274021253, 470 662 C 432 704, 352 764, 296 940 Z" fill="#081a24" opacity=".96"/>
+  <path d="M 70 648 L 108.08000000000001 701.76 L 85.9936 699.52 L 101.2256 733.12 L 80.6624 729.76 L 90.944 760 L 49.056 760 L 59.337599999999995 729.76 L 38.7744 733.12 L 54.0064 699.52 L 31.919999999999995 701.76 Z" fill="#081a24" opacity="0.9"/>
+  <rect width="1200" height="900" filter="url(#grain-ferry)" opacity=".55"/>
+</svg>

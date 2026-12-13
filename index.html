@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>屿见 · 海岛慢游指南</title>
+  <meta name="description" content="屿见，一本关于海岛慢游的指南。三条漫游路线、八个岛上来处、一册影像志，把日子交给潮汐，把脚步留给海风。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    if (new URLSearchParams(location.search).has("flat")) document.documentElement.classList.add("flat");
+  </script>
+</head>
+<body data-page="home">
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="屿见首页">
+        <img class="brand-mark" src="assets/img/logo.svg" alt="">
+        <span class="brand-name">屿见</span>
+        <span class="brand-sub">YUJIAN ISLAND</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="routes.html" data-nav="routes">漫游路线</a>
+        <a href="places.html" data-nav="places">岛上来处</a>
+        <a href="gallery.html" data-nav="gallery">影像志</a>
+        <a href="about.html" data-nav="about">关于屿见</a>
+        <a href="contact.html" data-nav="contact" class="nav-cta">上岛之前</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f8e8d2"/>
+              <stop offset=".55" stop-color="#f4d2b3"/>
+              <stop offset="1" stop-color="#eec7ae"/>
+            </linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#6c9c92"/>
+              <stop offset=".45" stop-color="#3f7775"/>
+              <stop offset="1" stop-color="#174549"/>
+            </linearGradient>
+            <radialGradient id="sunGlow">
+              <stop offset="0" stop-color="#ffe4ae" stop-opacity=".95"/>
+              <stop offset=".45" stop-color="#ffd99d" stop-opacity=".4"/>
+              <stop offset="1" stop-color="#ffd99d" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="island" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2c5a5b"/>
+              <stop offset="1" stop-color="#102f33"/>
+            </linearGradient>
+            <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ffe8bc" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#ffe8bc" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <rect width="1600" height="900" fill="url(#sky)"/>
+          <circle class="hero-sun" cx="1150" cy="215" r="260" fill="url(#sunGlow)"/>
+          <circle cx="1150" cy="215" r="96" fill="#ffe3ab" opacity=".95"/>
+
+          <path d="M0 512 C 190 430, 340 452, 470 500 S 760 545, 900 505 S 1120 425, 1290 465 S 1500 520, 1600 500 L1600 620 L0 620 Z" fill="#92aca0" opacity=".42"/>
+          <path d="M0 548 C 200 486, 400 500, 560 540 S 900 578, 1080 536 S 1340 478, 1600 536 L1600 640 L0 640 Z" fill="#6f958b" opacity=".5"/>
+          <path d="M0 584 C 260 536, 520 560, 760 584 S 1180 620, 1420 572 S 1540 556, 1600 566 L1600 676 L0 676 Z" fill="#4d7b72" opacity=".6"/>
+
+          <rect y="610" width="1600" height="290" fill="url(#sea)"/>
+          <g stroke="#f7ead1" stroke-width="2" fill="none" opacity=".22" stroke-linecap="round">
+            <path d="M120 690 q 70 -9 140 0 t 140 0"/>
+            <path d="M520 740 q 90 -10 180 0 t 180 0"/>
+            <path d="M980 668 q 80 -8 160 0 t 160 0"/>
+            <path d="M760 800 q 110 -11 220 0 t 220 0"/>
+            <path d="M180 828 q 100 -9 200 0 t 200 0"/>
+            <path d="M1140 760 q 70 -7 140 0 t 140 0"/>
+          </g>
+
+          <path d="M1600 900 L1600 512 C 1510 508, 1460 552, 1418 606 C 1380 654, 1330 680, 1284 722 C 1240 762, 1204 824, 1178 900 Z" fill="#245153" opacity=".92"/>
+          <path d="M1600 900 L1600 566 C 1530 560, 1486 596, 1450 644 C 1414 692, 1366 716, 1322 760 C 1288 794, 1258 848, 1236 900 Z" fill="url(#island)"/>
+
+          <g transform="translate(1435 492)">
+            <path d="M -30 190 L 30 190 L 20 22 L -20 22 Z" fill="#f3e7cf"/>
+            <path d="M -22 120 L 22 120 L 18 86 L -18 86 Z" fill="#dd6841" opacity=".9"/>
+            <path d="M -19 66 L 19 66 L 16 40 L -16 40 Z" fill="#dd6841" opacity=".75"/>
+            <rect x="-26" y="14" width="52" height="26" fill="#e9d9bd"/>
+            <rect x="-12" y="0" width="24" height="16" fill="#ffe9b9"/>
+            <path d="M -34 0 L 34 0 L 0 -28 Z" fill="#173a3d"/>
+            <path d="M -12 0 L -310 -60 L -310 10 Z" fill="url(#beam)" transform="translate(-1 0)"/>
+            <path d="M 12 0 L 310 -60 L 310 10 Z" fill="url(#beam)"/>
+            <rect x="-4" y="-52" width="8" height="26" fill="#173a3d"/>
+          </g>
+
+          <g class="hero-boat" transform="translate(880 640)">
+            <path d="M -76 26 L 76 26 L 52 48 L -54 48 Z" fill="#0f3438"/>
+            <path d="M -2 24 L -2 -76 L 62 22 Z" fill="#f6e8ce" opacity=".95"/>
+            <path d="M -10 24 L -10 -58 L -66 22 Z" fill="#e8d2b2" opacity=".85"/>
+            <path d="M -2 -76 L 44 24" stroke="#0f3438" stroke-width="3"/>
+            <path d="M -88 58 q 48 8 96 0 t 96 0" stroke="#f3e3c7" stroke-width="2" fill="none" opacity=".4"/>
+          </g>
+
+          <g fill="none" stroke="#2f4f4c" stroke-width="2.4" stroke-linecap="round" opacity=".65">
+            <path class="bird" d="M1000 268 q 9 -9 18 0 q 9 -9 18 0"/>
+            <path class="bird bird--2" d="M1074 236 q 7 -7 14 0 q 7 -7 14 0"/>
+            <path class="bird bird--3" d="M954 218 q 6 -6 12 0 q 6 -6 12 0"/>
+          </g>
+
+          <path d="M1600 900 L1600 760 C 1500 742, 1420 800, 1340 900 Z" fill="#0b262a" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="hero-veil"></div>
+
+      <div class="hero-content container">
+        <div class="hero-stagger">
+          <p class="hero-kicker">ISLAND SLOW TRAVEL · 26°N 121°E</p>
+          <h1 class="hero-title"><span>屿</span><span>见</span><span class="hero-seal">海岛<br>慢游</span></h1>
+          <p class="hero-sub">把日子交给潮汐，<br>把脚步留给海风。</p>
+          <div class="hero-actions">
+            <a class="btn btn--solid" href="routes.html">开始漫游
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 3l5 5-5 5"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="about.html">岛屿来信</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="container hero-foot-inner">
+          <div class="tide-card">
+            <span class="tide-dot"></span>
+            <span>今日潮汐 <b>涨潮 08:42 · 退潮 15:06</b></span>
+            <span>东南风 3 级</span>
+            <span>23°C</span>
+          </div>
+          <div class="scroll-cue">SCROLL TO WANDER</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ISLAND NOTES <i>·</i> 潮汐 <i>·</i> 灯塔 <i>·</i> 渔火 <i>·</i> 环岛公路 <i>·</i> 盐田 <i>·</i> 晚风 <i>·</i> SLOW DOWN <i>·</i> 屿见 <i>·</i></span>
+        <span>ISLAND NOTES <i>·</i> 潮汐 <i>·</i> 灯塔 <i>·</i> 渔火 <i>·</i> 环岛公路 <i>·</i> 盐田 <i>·</i> 晚风 <i>·</i> SLOW DOWN <i>·</i> 屿见 <i>·</i></span>
+      </div>
+    </div>
+
+    <section class="section intro" id="letter">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <p class="eyebrow"><span class="num">01</span> / LETTER FROM THE ISLAND</p>
+          <h2 class="intro-title">一座小岛，<br>教会我们<em>慢下来</em>。</h2>
+        </div>
+        <div class="intro-copy reveal" data-delay="1">
+          <p>屿见不是一份打卡清单，而是一封来自海边的邀请。我们记录潮汐的时间、旧屋的朝向、渔民收网的午后，也记录那些没有名字的小路。</p>
+          <p>在这里，一天只做三件事：看海、走路、等一场日落。剩下的，交给风。</p>
+          <div class="intro-sign">
+            <strong>屿见编辑部</strong>
+            <small>EST. 2019 · 21.6 KM² OF SLOWNESS</small>
+            <div class="stamp" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal">
+          <div class="stat-num"><span data-count="21.6" data-decimals="1">0</span><small>km²</small></div>
+          <div class="stat-label">岛屿陆地面积</div>
+        </div>
+        <div class="stat reveal" data-delay="1">
+          <div class="stat-num"><span data-count="38">0</span><small>km</small></div>
+          <div class="stat-label">环岛公路全长</div>
+        </div>
+        <div class="stat reveal" data-delay="2">
+          <div class="stat-num"><span data-count="1204">0</span><small>人</small></div>
+          <div class="stat-label">常住岛民</div>
+        </div>
+        <div class="stat reveal" data-delay="3">
+          <div class="stat-num"><span>04–10</span><small>月</small></div>
+          <div class="stat-label">最佳上岛季节</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section routes-preview" id="routes-preview">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="num">02</span> / THREE WAYS TO WANDER</p>
+            <h2>三条路线，<br>三种走法。</h2>
+          </div>
+          <a class="section-link" href="routes.html">查看全部路线 →</a>
+        </div>
+        <div class="route-grid">
+          <a class="route-card reveal" href="routes.html#route-1">
+            <div class="route-media">
+              <img src="assets/img/cove.svg" alt="清晨海湾与帆船插画" loading="lazy">
+              <span class="tag">EAST COAST · 01</span>
+            </div>
+            <div class="route-body">
+              <h3>环岛公路<small>THE EAST COAST LOOP</small></h3>
+              <p>沿着海岸线骑行，把灯塔、盐田、渔市和一场落日串成一天。</p>
+              <div class="route-meta"><span><b>38.0</b> km</span><span><b>2</b> 天</span><span><b>公路车</b></span></div>
+            </div>
+          </a>
+          <a class="route-card reveal" data-delay="1" href="routes.html#route-2">
+            <div class="route-media">
+              <img src="assets/img/village.svg" alt="海边石厝渔村插画" loading="lazy">
+              <span class="tag">WEST VILLAGE · 02</span>
+            </div>
+            <div class="route-body">
+              <h3>渔村慢行<small>THE OLD VILLAGE WALK</small></h3>
+              <p>在石厝之间迷路，跟晒网的阿嬷聊天，吃一碗刚上岸的海鲜面。</p>
+              <div class="route-meta"><span><b>6.4</b> km</span><span><b>3</b> 小时</span><span><b>步行</b></span></div>
+            </div>
+          </a>
+          <a class="route-card reveal" data-delay="2" href="routes.html#route-3">
+            <div class="route-media">
+              <img src="assets/img/lighthouse.svg" alt="暮色中的灯塔插画" loading="lazy">
+              <span class="tag">NORTH RIDGE · 03</span>
+            </div>
+            <div class="route-body">
+              <h3>灯塔徒步<small>THE LIGHTHOUSE TRAIL</small></h3>
+              <p>穿过风车与松林，在岛的最北端等待灯塔亮起的那一分钟。</p>
+              <div class="route-meta"><span><b>11.2</b> km</span><span><b>5</b> 小时</span><span><b>徒步</b></span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container quote-inner reveal">
+        <p class="eyebrow">ISLAND SAYING · NO. 07</p>
+        <blockquote>海不催人，<br><em>人自缓。</em></blockquote>
+        <cite>—— 岛上一位修船匠，2021 年夏</cite>
+      </div>
+    </section>
+
+    <section class="section gallery-preview" id="gallery-preview">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="num">03</span> / ISLAND ARCHIVE</p>
+            <h2>把光与风，<br>收进影像志。</h2>
+          </div>
+          <a class="section-link" href="gallery.html">进入影像志 →</a>
+        </div>
+        <div class="preview-grid">
+          <figure class="preview-item reveal">
+            <img src="assets/img/cove.svg" alt="半月湾的清晨" loading="lazy">
+            <figcaption><span>半月湾的清晨</span><span>PLATE 01</span></figcaption>
+          </figure>
+          <figure class="preview-item reveal" data-delay="1">
+            <img src="assets/img/flats.svg" alt="退潮后的盐田" loading="lazy">
+            <figcaption><span>退潮后的盐田</span><span>PLATE 04</span></figcaption>
+          </figure>
+          <figure class="preview-item reveal" data-delay="2">
+            <img src="assets/img/ferry.svg" alt="夜航渡口" loading="lazy">
+            <figcaption><span>夜航渡口</span><span>PLATE 06</span></figcaption>
+          </figure>
+          <figure class="preview-item reveal" data-delay="3">
+            <img src="assets/img/pines.svg" alt="风车山脊的松林" loading="lazy">
+            <figcaption><span>风车山脊</span><span>PLATE 07</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div>
+            <p class="eyebrow" style="color: rgba(247,241,228,.55)">PLAN YOUR SLOW DAY</p>
+            <h2>下一次潮汐，<br><em>岛上见。</em></h2>
+            <p>查看船班、天气与上岛须知，我们为你留了一盏灯。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--coral" href="contact.html">上岛之前</a>
+            <a class="btn btn--light" href="places.html">逛逛岛上</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-mark" src="assets/img/logo.svg" alt="">
+            <span class="brand-name">屿见</span>
+          </a>
+          <p>一份关于海岛慢游的独立指南。<br>由岛民与创作者共同维护，<br>愿你在这里，遇见真正的海。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>EXPLORE</h4>
+            <a href="routes.html">漫游路线</a>
+            <a href="places.html">岛上来处</a>
+            <a href="gallery.html">影像志</a>
+          </div>
+          <div class="footer-col">
+            <h4>ABOUT</h4>
+            <a href="about.html">关于屿见</a>
+            <a href="contact.html">上岛之前</a>
+            <a href="contact.html#faq">常见问题</a>
+          </div>
+          <div class="footer-col">
+            <h4>CONTACT</h4>
+            <p>hello@yujian.island</p>
+            <p>福建省 · 屿见岛</p>
+            <p>+86 0593 888 0216</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">屿见</div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> YUJIAN ISLAND · MADE FOR SLOW DAYS</span>
+        <a class="to-top" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

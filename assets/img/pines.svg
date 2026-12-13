@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img">
+  <defs>
+    <linearGradient id="sky-pines" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dce6dd"/>
+      <stop offset=".55" stop-color="#a7c0b2"/>
+      <stop offset="1" stop-color="#6f9387"/>
+    </linearGradient>
+    <linearGradient id="sea-pines" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#527f78"/>
+      <stop offset="1" stop-color="#1b3f3e"/>
+    </linearGradient>
+    <radialGradient id="glow-pines">
+      <stop offset="0" stop-color="#dfe5cb" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#dfe5cb" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain-pines" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="101"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-pines)"/>
+  <circle cx="300" cy="250" r="182" fill="url(#glow-pines)"/>
+  <circle cx="300" cy="250" r="70" fill="#f7f3d9" opacity=".95"/>
+  <path d="M -60 940 L -60 495.0 C 34.3 495.0, 34.3 454.8, 128.6 454.8 C 222.9 454.8, 222.9 461.7, 317.1 461.7 C 411.4 461.7, 411.4 388.7, 505.7 388.7 C 600.0 388.7, 600.0 450.7, 694.3 450.7 C 788.6 450.7, 788.6 409.1, 882.9 409.1 C 977.1 409.1, 977.1 467.0, 1071.4 467.0 C 1165.7 467.0, 1165.7 495.0, 1260.0 495.0 L 1260 940 Z" fill="#7fa08e" opacity="0.55"/><path d="M -60 940 L -60 560.0 C 34.3 560.0, 34.3 540.1, 128.6 540.1 C 222.9 540.1, 222.9 539.4, 317.1 539.4 C 411.4 539.4, 411.4 530.7, 505.7 530.7 C 600.0 530.7, 600.0 492.5, 694.3 492.5 C 788.6 492.5, 788.6 530.1, 882.9 530.1 C 977.1 530.1, 977.1 521.6, 1071.4 521.6 C 1165.7 521.6, 1165.7 560.0, 1260.0 560.0 L 1260 940 Z" fill="#4d7365" opacity="0.75"/>
+  <rect x="-20" y="600" width="1240" height="340" fill="url(#sea-pines)"/>
+  <path d="M 269 620 q 69 -7 138 0 t 138 0" fill="none" stroke="#eef4e6" stroke-width="1.8" opacity="0.12"/><path d="M 384 662 q 128 -7 257 0 t 257 0" fill="none" stroke="#eef4e6" stroke-width="1.4" opacity="0.11"/><path d="M 541 689 q 108 -7 215 0 t 215 0" fill="none" stroke="#eef4e6" stroke-width="2.0" opacity="0.22"/><path d="M 31 705 q 121 -7 243 0 t 243 0" fill="none" stroke="#eef4e6" stroke-width="2.2" opacity="0.13"/><path d="M 764 750 q 57 -7 114 0 t 114 0" fill="none" stroke="#eef4e6" stroke-width="1.0" opacity="0.12"/><path d="M 92 757 q 43 -7 86 0 t 86 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.17"/><path d="M -78 806 q 94 -7 188 0 t 188 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.28"/><path d="M 731 815 q 50 -7 99 0 t 99 0" fill="none" stroke="#eef4e6" stroke-width="2.4" opacity="0.19"/><path d="M 170 921 q 89 -7 177 0 t 177 0" fill="none" stroke="#eef4e6" stroke-width="1.2" opacity="0.12"/><path d="M 533 895 q 115 -7 229 0 t 229 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.27"/><path d="M 728 1039 q 132 -7 265 0 t 265 0" fill="none" stroke="#eef4e6" stroke-width="1.8" opacity="0.26"/><path d="M 766 955 q 45 -7 90 0 t 90 0" fill="none" stroke="#eef4e6" stroke-width="2.1" opacity="0.22"/><path d="M 350 1050 q 124 -7 247 0 t 247 0" fill="none" stroke="#eef4e6" stroke-width="2.5" opacity="0.12"/>
+  <path d="M 120 510 L 184.60000000000002 601.2 L 147.132 597.4 L 172.972 654.4 L 138.088 648.7 L 155.53 700 L 84.47 700 L 101.91199999999999 648.7 L 67.02799999999999 654.4 L 92.868 597.4 L 55.39999999999999 601.2 Z" fill="#0f2f2b" opacity="0.95"/><path d="M 220 560 L 271 632 L 241.42000000000002 629 L 261.82 674 L 234.28 669.5 L 248.05 710 L 191.95 710 L 205.72 669.5 L 178.18 674 L 198.57999999999998 629 L 169 632 Z" fill="#143934" opacity="0.9"/><path d="M 1030 480 L 1101.4 580.8 L 1059.988 576.6 L 1088.548 639.6 L 1049.992 633.3 L 1069.27 690 L 990.73 690 L 1010.008 633.3 L 971.452 639.6 L 1000.012 576.6 L 958.6 580.8 Z" fill="#0f2f2b" opacity="0.9"/><path d="M 1120 550 L 1171 622 L 1141.42 619 L 1161.82 664 L 1134.28 659.5 L 1148.05 700 L 1091.95 700 L 1105.72 659.5 L 1078.18 664 L 1098.58 619 L 1069 622 Z" fill="#123531" opacity="0.85"/>
+  <path d="M -40 940 L -40 551.8802691996098 C 140 528.1894157011993, 300 624.3767316569574, 470 662 C 432 704, 352 764, 296 940 Z" fill="#122f2c" opacity=".96"/>
+  
+  <rect width="1200" height="900" filter="url(#grain-pines)" opacity=".55"/>
+</svg>

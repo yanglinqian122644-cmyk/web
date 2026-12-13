@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>岛上来处 · 屿见</title>
+  <meta name="description" content="屿见岛的八个来处：灯塔、海湾、盐田、渔村、山脊、旧街、梯田与渡口，可按海岸、村落、山野、人文筛选。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="places">
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="屿见首页">
+        <img class="brand-mark" src="assets/img/logo.svg" alt="">
+        <span class="brand-name">屿见</span>
+        <span class="brand-sub">YUJIAN ISLAND</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="routes.html" data-nav="routes">漫游路线</a>
+        <a href="places.html" data-nav="places">岛上来处</a>
+        <a href="gallery.html" data-nav="gallery">影像志</a>
+        <a href="about.html" data-nav="about">关于屿见</a>
+        <a href="contact.html" data-nav="contact" class="nav-cta">上岛之前</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" data-index="03">
+      <div class="container">
+        <p class="eyebrow"><span class="num">03</span> / PLACES ON THE ISLAND</p>
+        <h1>岛上来处</h1>
+        <p class="lede">八个值得绕路的地方。有的只适合清晨，有的必须在退潮时抵达。按心情筛选，点开卡片，看看它今天是否开门。</p>
+        <div class="page-hero-foot">
+          <span><i></i> 08 PLACES</span>
+          <span><i></i> 04 CATEGORIES</span>
+          <span><i></i> OPEN ALL YEAR</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="filter-buttons" role="group" aria-label="按类型筛选地点">
+            <button class="filter-btn is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-btn" type="button" data-filter="coast">海岸</button>
+            <button class="filter-btn" type="button" data-filter="village">村落</button>
+            <button class="filter-btn" type="button" data-filter="hill">山野</button>
+            <button class="filter-btn" type="button" data-filter="culture">人文</button>
+          </div>
+          <span class="filter-count" data-filter-count>08 PLACES</span>
+        </div>
+
+        <div class="place-grid" id="places-grid">
+          <article class="place-card reveal" tabindex="0" role="button"
+            data-category="coast" data-title="沙尾灯塔" data-cat-label="COAST · 海岸"
+            data-img="assets/img/lighthouse.svg"
+            data-desc="白色的塔身立在岛的最东端，是屿见每天最早醒来的地方。清晨五点四十，守塔人老周会准时关掉塔灯，然后去码头买第一网鱼。"
+            data-time="日出前 30 分钟 · 全天可到"
+            data-access="环岛公路东段 7.2 公里处，骑行约 25 分钟"
+            data-tip="灯塔内部不对外开放，平台外就能看到整片东海。风大，注意站稳。">
+            <div class="place-media">
+              <img src="assets/img/lighthouse.svg" alt="沙尾灯塔插画" loading="lazy">
+              <span class="place-cat">海岸</span>
+              <span class="place-no">01</span>
+            </div>
+            <div class="place-body">
+              <h3>沙尾灯塔</h3>
+              <p>岛的最东端，每天最早亮起也最早熄灭的一盏灯。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-delay="1" tabindex="0" role="button"
+            data-category="coast" data-title="半月湾" data-cat-label="COAST · 海岸"
+            data-img="assets/img/cove.svg"
+            data-desc="一弯新月形的沙滩，退潮时会露出一条通往小礁石的路。沙滩不长，走完只要七分钟，但很多人会在这里坐一整个下午。"
+            data-time="全天 · 建议清晨或日落前"
+            data-access="旧港码头向南步行 15 分钟，沿途有蓝色路标"
+            data-tip="禁止在礁石区游泳。涨潮速度比看起来快，留意岸边警示线。">
+            <div class="place-media">
+              <img src="assets/img/cove.svg" alt="半月湾插画" loading="lazy">
+              <span class="place-cat">海岸</span>
+              <span class="place-no">02</span>
+            </div>
+            <div class="place-body">
+              <h3>半月湾</h3>
+              <p>退潮后多出一条小路，通向海里的一块孤独礁石。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-delay="2" tabindex="0" role="button"
+            data-category="culture" data-title="白盐盐田" data-cat-label="CULTURE · 人文"
+            data-img="assets/img/flats.svg"
+            data-desc="三百多格盐田沿着南岸铺开，像一面被切碎的镜子。晒盐的阿公说，最好的盐要等风、等太阳，也等一场刚刚好的雨。"
+            data-time="日出后 2 小时 · 导览需预约"
+            data-access="岛南盐场路，公交 2 路至「盐田站」"
+            data-tip="盐田反光很强，记得戴墨镜。不要踩进结晶池，盐壳很脆。">
+            <div class="place-media">
+              <img src="assets/img/flats.svg" alt="白盐盐田插画" loading="lazy">
+              <span class="place-cat">人文</span>
+              <span class="place-no">03</span>
+            </div>
+            <div class="place-body">
+              <h3>白盐盐田</h3>
+              <p>风、阳光和海水，在这里被慢慢晒成一小粒盐。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" tabindex="0" role="button"
+            data-category="village" data-title="石厝渔村" data-cat-label="VILLAGE · 村落"
+            data-img="assets/img/village.svg"
+            data-desc="用岛上的花岗岩一块块垒起来的村子，巷子窄得只容两人并肩。傍晚时分，家家户户的窗口会亮起橘色的灯。"
+            data-time="全天 · 傍晚最热闹"
+            data-access="西岸石厝村，环岛公交「石厝」站下车"
+            data-tip="村里仍有居民生活，拍照前请先打招呼。周一上午的渔市最值得看。">
+            <div class="place-media">
+              <img src="assets/img/village.svg" alt="石厝渔村插画" loading="lazy">
+              <span class="place-cat">村落</span>
+              <span class="place-no">04</span>
+            </div>
+            <div class="place-body">
+              <h3>石厝渔村</h3>
+              <p>石头房子、晒网场和一棵三百年的榕树。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-delay="1" tabindex="0" role="button"
+            data-category="hill" data-title="风车山脊" data-cat-label="HILL · 山野"
+            data-img="assets/img/pines.svg"
+            data-desc="三座白色风车站在山脊上，脚下是整片松林和海。上坡的路有点陡，但山顶的风会替你把汗吹干。"
+            data-time="全天 · 日落前 1 小时最佳"
+            data-access="环岛公路北段岔路，推车步行约 40 分钟"
+            data-tip="山脊没有遮阴，夏天请避开正午。风大时不要靠近风车基座。">
+            <div class="place-media">
+              <img src="assets/img/pines.svg" alt="风车山脊插画" loading="lazy">
+              <span class="place-cat">山野</span>
+              <span class="place-no">05</span>
+            </div>
+            <div class="place-body">
+              <h3>风车山脊</h3>
+              <p>松林之上，三座风车和整片会发光的海。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-delay="2" tabindex="0" role="button"
+            data-category="culture" data-title="旧港街" data-cat-label="CULTURE · 人文"
+            data-img="assets/img/street.svg"
+            data-desc="一条只有两百米长的老街，卖渔具、凉茶和手写船票。街尾的杂货铺还保留着 1980 年代的木柜台。"
+            data-time="08:00–20:00 · 凉茶铺周三休"
+            data-access="旧港码头旁，步行 3 分钟"
+            data-tip="街尾的鱼丸汤下午三点出锅，卖完为止。可以带一个空瓶子打凉茶。">
+            <div class="place-media">
+              <img src="assets/img/street.svg" alt="旧港街插画" loading="lazy">
+              <span class="place-cat">人文</span>
+              <span class="place-no">06</span>
+            </div>
+            <div class="place-body">
+              <h3>旧港街</h3>
+              <p>两百米长，装着整座岛最慢的日常。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" tabindex="0" role="button"
+            data-category="hill" data-title="雾岭梯田" data-cat-label="HILL · 山野"
+            data-img="assets/img/terrace.svg"
+            data-desc="山腰上的梯田一层层向海面落下去。春天灌水时，每一格田都映着天光，像一条通往云里的路。"
+            data-time="日出后至日落前 · 雨后最美"
+            data-access="岛西雾岭，徒步入口在石厝村后山"
+            data-tip="田埂湿滑，请走石阶。不要踩入正在耕作的田块。">
+            <div class="place-media">
+              <img src="assets/img/terrace.svg" alt="雾岭梯田插画" loading="lazy">
+              <span class="place-cat">山野</span>
+              <span class="place-no">07</span>
+            </div>
+            <div class="place-body">
+              <h3>雾岭梯田</h3>
+              <p>一层田，一层雾，一直铺到海的方向。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+
+          <article class="place-card reveal" data-delay="1" tabindex="0" role="button"
+            data-category="culture" data-title="夜航渡口" data-cat-label="CULTURE · 人文"
+            data-img="assets/img/ferry.svg"
+            data-desc="每天最后一班船从这里离开。候船室只有十二个座位，墙上挂着一块手写的潮汐表。船开走后，码头会安静得只剩浪声。"
+            data-time="末班船 18:30 · 候船室 18:00 开门"
+            data-access="旧港码头最西侧，距旧港街 200 米"
+            data-tip="末班船不等人，建议提前 20 分钟到。夜航时请坐船舱内。">
+            <div class="place-media">
+              <img src="assets/img/ferry.svg" alt="夜航渡口插画" loading="lazy">
+              <span class="place-cat">人文</span>
+              <span class="place-no">08</span>
+            </div>
+            <div class="place-body">
+              <h3>夜航渡口</h3>
+              <p>最后一班船离开后，整座码头属于海浪。</p>
+              <span class="place-more">查看详情</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div>
+            <p class="eyebrow" style="color: rgba(247,241,228,.55)">BEFORE YOU GO</p>
+            <h2>挑好了地方，<br><em>就该看船班了。</em></h2>
+            <p>上岛前请确认天气与船班，部分地点在雨天关闭。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--coral" href="contact.html">上岛之前</a>
+            <a class="btn btn--light" href="gallery.html">看看影像</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="placeModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="placeModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close-modal aria-label="关闭详情">×</button>
+      <div class="modal-media">
+        <img src="assets/img/cove.svg" alt="">
+      </div>
+      <div class="modal-body">
+        <span class="place-cat modal-cat"></span>
+        <h2 class="modal-title" id="placeModalTitle">沙尾灯塔</h2>
+        <p class="modal-desc"></p>
+        <dl class="modal-facts">
+          <div><dt>BEST TIME</dt><dd class="fact-time"></dd></div>
+          <div><dt>HOW TO GO</dt><dd class="fact-access"></dd></div>
+          <div><dt>LOCAL TIP</dt><dd class="fact-tip"></dd></div>
+        </dl>
+        <a class="btn btn--solid" href="contact.html">加入我的行程 →</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-mark" src="assets/img/logo.svg" alt="">
+            <span class="brand-name">屿见</span>
+          </a>
+          <p>一份关于海岛慢游的独立指南。<br>由岛民与创作者共同维护，<br>愿你在这里，遇见真正的海。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>EXPLORE</h4>
+            <a href="routes.html">漫游路线</a>
+            <a href="places.html">岛上来处</a>
+            <a href="gallery.html">影像志</a>
+          </div>
+          <div class="footer-col">
+            <h4>ABOUT</h4>
+            <a href="about.html">关于屿见</a>
+            <a href="contact.html">上岛之前</a>
+            <a href="contact.html#faq">常见问题</a>
+          </div>
+          <div class="footer-col">
+            <h4>CONTACT</h4>
+            <p>hello@yujian.island</p>
+            <p>福建省 · 屿见岛</p>
+            <p>+86 0593 888 0216</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">屿见</div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> YUJIAN ISLAND · MADE FOR SLOW DAYS</span>
+        <a class="to-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

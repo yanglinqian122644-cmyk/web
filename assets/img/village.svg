@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img">
+  <defs>
+    <linearGradient id="sky-village" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e3c3"/>
+      <stop offset=".55" stop-color="#eec49b"/>
+      <stop offset="1" stop-color="#a9c4b4"/>
+    </linearGradient>
+    <linearGradient id="sea-village" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c948b"/>
+      <stop offset="1" stop-color="#255459"/>
+    </linearGradient>
+    <radialGradient id="glow-village">
+      <stop offset="0" stop-color="#f8cf8d" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f8cf8d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain-village" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="37"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-village)"/>
+  <circle cx="520" cy="255" r="202.8" fill="url(#glow-village)"/>
+  <circle cx="520" cy="255" r="78" fill="#fff0c8" opacity=".95"/>
+  <path d="M -60 940 L -60 505.0 C 34.3 505.0, 34.3 492.1, 128.6 492.1 C 222.9 492.1, 222.9 466.8, 317.1 466.8 C 411.4 466.8, 411.4 457.0, 505.7 457.0 C 600.0 457.0, 600.0 438.1, 694.3 438.1 C 788.6 438.1, 788.6 464.1, 882.9 464.1 C 977.1 464.1, 977.1 469.4, 1071.4 469.4 C 1165.7 469.4, 1165.7 505.0, 1260.0 505.0 L 1260 940 Z" fill="#7ea295" opacity="0.55"/><path d="M -60 940 L -60 560.0 C 34.3 560.0, 34.3 531.6, 128.6 531.6 C 222.9 531.6, 222.9 539.6, 317.1 539.6 C 411.4 539.6, 411.4 513.9, 505.7 513.9 C 600.0 513.9, 600.0 496.0, 694.3 496.0 C 788.6 496.0, 788.6 526.8, 882.9 526.8 C 977.1 526.8, 977.1 528.6, 1071.4 528.6 C 1165.7 528.6, 1165.7 560.0, 1260.0 560.0 L 1260 940 Z" fill="#4d7a72" opacity="0.7"/>
+  <rect x="-20" y="600" width="1240" height="340" fill="url(#sea-village)"/>
+  <path d="M 250 620 q 45 -7 90 0 t 90 0" fill="none" stroke="#eef4e6" stroke-width="2.4" opacity="0.13"/><path d="M 63 652 q 99 -7 199 0 t 199 0" fill="none" stroke="#eef4e6" stroke-width="1.7" opacity="0.28"/><path d="M 606 707 q 44 -7 88 0 t 88 0" fill="none" stroke="#eef4e6" stroke-width="2.3" opacity="0.10"/><path d="M 193 735 q 116 -7 231 0 t 231 0" fill="none" stroke="#eef4e6" stroke-width="1.4" opacity="0.20"/><path d="M -79 795 q 69 -7 139 0 t 139 0" fill="none" stroke="#eef4e6" stroke-width="1.7" opacity="0.15"/><path d="M 625 788 q 49 -7 98 0 t 98 0" fill="none" stroke="#eef4e6" stroke-width="1.5" opacity="0.26"/><path d="M 796 843 q 62 -7 123 0 t 123 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.24"/><path d="M 37 849 q 122 -7 244 0 t 244 0" fill="none" stroke="#eef4e6" stroke-width="1.6" opacity="0.17"/><path d="M 389 879 q 46 -7 91 0 t 91 0" fill="none" stroke="#eef4e6" stroke-width="1.3" opacity="0.12"/><path d="M 75 932 q 101 -7 202 0 t 202 0" fill="none" stroke="#eef4e6" stroke-width="2.3" opacity="0.15"/><path d="M 760 1051 q 113 -7 226 0 t 226 0" fill="none" stroke="#eef4e6" stroke-width="2.5" opacity="0.16"/><path d="M 68 961 q 126 -7 252 0 t 252 0" fill="none" stroke="#eef4e6" stroke-width="1.3" opacity="0.27"/><path d="M 300 1052 q 42 -7 85 0 t 85 0" fill="none" stroke="#eef4e6" stroke-width="2.1" opacity="0.11"/>
+  <g>
+      <path d="M 596 662 Q 800 630 1068 648 L 1092 690 L 590 690 Z" fill="#c9a678" opacity=".55"/>
+      <g>
+    <rect x="760" y="578" width="84" height="62" fill="#f2e3ca" rx="1"/>
+    <path d="M 748.24 578 L 802 542.72 L 855.76 578 Z" fill="#8c4f3c"/>
+    <rect x="776.8" y="601.56" width="15.12" height="16.12" fill="#f4c66c" opacity="0.92"/>
+    <rect x="810.4" y="601.56" width="15.12" height="16.12" fill="#f4c66c" opacity="0.75"/>
+  </g>
+      <g>
+    <rect x="862" y="596" width="68" height="52" fill="#e9d6b8" rx="1"/>
+    <path d="M 852.48 596 L 896 567.44 L 939.52 596 Z" fill="#6e4235"/>
+    <rect x="875.6" y="615.76" width="12.24" height="13.52" fill="#f4c66c" opacity="0.92"/>
+    <rect x="902.8" y="615.76" width="12.24" height="13.52" fill="#f4c66c" opacity="0.75"/>
+  </g>
+      <g>
+    <rect x="676" y="602" width="60" height="48" fill="#f4e7cf" rx="1"/>
+    <path d="M 667.6 602 L 706 576.8 L 744.4 602 Z" fill="#7d4636"/>
+    <rect x="688" y="620.24" width="10.799999999999999" height="12.48" fill="#f4c66c" opacity="0.92"/>
+    <rect x="712" y="620.24" width="10.799999999999999" height="12.48" fill="#f4c66c" opacity="0.75"/>
+  </g>
+      <g>
+    <rect x="944" y="600" width="92" height="56" fill="#e4d0b2" rx="1"/>
+    <path d="M 931.12 600 L 990 561.36 L 1048.88 600 Z" fill="#5e3a30"/>
+    <rect x="962.4" y="621.28" width="16.56" height="14.56" fill="#f4c66c" opacity="0.92"/>
+    <rect x="999.2" y="621.28" width="16.56" height="14.56" fill="#f4c66c" opacity="0.75"/>
+  </g>
+      <path d="M 700 676 q 60 -18 120 0" stroke="#d9b887" stroke-width="3" fill="none" opacity=".6"/>
+    </g>
+  <path d="M -40 940 L -40 551.260185316205 C 140 534.038186587859, 300 603.8434959133156, 470 662 C 432 704, 352 764, 296 940 Z" fill="#173d3c" opacity=".96"/>
+  <path d="M 70 648 L 108.08000000000001 701.76 L 85.9936 699.52 L 101.2256 733.12 L 80.6624 729.76 L 90.944 760 L 49.056 760 L 59.337599999999995 729.76 L 38.7744 733.12 L 54.0064 699.52 L 31.919999999999995 701.76 Z" fill="#173d3c" opacity="0.9"/>
+  <rect width="1200" height="900" filter="url(#grain-village)" opacity=".55"/>
+</svg>

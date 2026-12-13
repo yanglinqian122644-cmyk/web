@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>上岛之前 · 屿见</title>
+  <meta name="description" content="屿见岛上岛指南：渡轮班次、天气建议、住宿信息、常见问题与联系表单。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="contact">
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="屿见首页">
+        <img class="brand-mark" src="assets/img/logo.svg" alt="">
+        <span class="brand-name">屿见</span>
+        <span class="brand-sub">YUJIAN ISLAND</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="index.html" data-nav="home">首页</a>
+        <a href="routes.html" data-nav="routes">漫游路线</a>
+        <a href="places.html" data-nav="places">岛上来处</a>
+        <a href="gallery.html" data-nav="gallery">影像志</a>
+        <a href="about.html" data-nav="about">关于屿见</a>
+        <a href="contact.html" data-nav="contact" class="nav-cta">上岛之前</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" data-index="06">
+      <div class="container">
+        <p class="eyebrow"><span class="num">06</span> / BEFORE YOU ARRIVE</p>
+        <h1>上岛之前</h1>
+        <p class="lede">船班、天气、住宿和一点心理准备。海岛不赶时间，但船会准时开。出发前请把这一页看完，也欢迎留下你的问题。</p>
+        <div class="page-hero-foot">
+          <span><i></i> FERRY · 3 DAILY</span>
+          <span><i></i> 26°N 121°E</span>
+          <span><i></i> RESPONSE IN 24H</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid" id="contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow"><span class="num">01</span> / GET IN TOUCH</p>
+          <h2>有疑问，<br>先写信给我们。</h2>
+          <p>无论是路线安排、船班变动，还是想带一位不会走路的朋友上岛，都可以直接问。我们住在岛上，回复可能慢一点，但一定会回。</p>
+          <ul class="info-list">
+            <li><span>EMAIL</span><b>hello@yujian.island</b></li>
+            <li><span>PHONE</span><b>+86 0593 888 0216</b></li>
+            <li><span>ADDRESS</span><b>福建省 · 屿见岛 · 旧港街 7 号</b></li>
+            <li><span>HOURS</span><b>周一至周六 09:00–18:00（船班日为 08:00 起）</b></li>
+          </ul>
+        </div>
+
+        <div class="form-card reveal" data-delay="1">
+          <div class="form-body">
+            <h3>给岛上写一封信</h3>
+            <p class="form-sub">带 * 的为必填项，我们会在 24 小时内回复。</p>
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="name">你的称呼 *</label>
+                <input id="name" name="name" type="text" placeholder="怎么称呼你？" autocomplete="name">
+                <span class="err">请填写至少 2 个字的称呼</span>
+              </div>
+              <div class="field">
+                <label for="email">邮箱 *</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+                <span class="err">请填写有效的邮箱地址</span>
+              </div>
+              <div class="field">
+                <label for="topic">想聊什么</label>
+                <select id="topic" name="topic">
+                  <option>路线与行程</option>
+                  <option>船班与天气</option>
+                  <option>住宿与长住</option>
+                  <option>合作与投稿</option>
+                  <option>只是想打个招呼</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">留言 *</label>
+                <textarea id="message" name="message" placeholder="写下你的问题，或者你期待中的那座岛……"></textarea>
+                <span class="err">请多写几句，至少 8 个字</span>
+              </div>
+              <div class="form-foot">
+                <span class="form-note">提交即表示你同意我们仅将信息用于回复本次咨询。</span>
+                <button class="btn btn--solid" type="submit">寄出这封信
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 3l5 5-5 5"/></svg>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="form-success" role="status">
+            <div class="ok">✓</div>
+            <h4>信已经寄出。</h4>
+            <p>我们会在 24 小时内回复你。<br>如果着急，可以直接拨打 0593-888-0216。</p>
+            <button class="btn btn--ghost" type="button" data-reset-form style="margin-top: 24px;">再写一封</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container ferry-wrap reveal">
+        <table class="ferry-table">
+          <caption>渡轮时刻表 · 沈家门 ⇄ 屿见</caption>
+          <thead>
+            <tr>
+              <th>出发</th>
+              <th>航线</th>
+              <th>抵达</th>
+              <th>航行</th>
+              <th>状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>08:00</td><td>沈家门 → 屿见</td><td>09:40</td><td>1h 40m</td><td class="status">可预订</td></tr>
+            <tr><td>11:30</td><td>沈家门 → 屿见</td><td>13:10</td><td>1h 40m</td><td class="status">可预订</td></tr>
+            <tr><td>15:00</td><td>沈家门 → 屿见（周日）</td><td>16:40</td><td>1h 40m</td><td class="status full">仅周日</td></tr>
+            <tr><td>09:10</td><td>屿见 → 沈家门</td><td>10:50</td><td>1h 40m</td><td class="status">可预订</td></tr>
+            <tr><td>13:20</td><td>屿见 → 沈家门</td><td>15:00</td><td>1h 40m</td><td class="status">可预订</td></tr>
+            <tr><td>18:30</td><td>屿见 → 沈家门（末班）</td><td>20:10</td><td>1h 40m</td><td class="status full">建议提前 20 分钟</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top: 16px; font-size: 11.5px; color: var(--ink-soft);">* 航班受天气影响，出发当日请以码头公告为准。台风季（7–9 月）可能临时停航。</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" style="background: var(--paper-2);" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <p class="eyebrow"><span class="num">02</span> / FAQ</p>
+          <h2>你可能<br>还想知道。</h2>
+          <p>如果这里没有你的问题，写信给我们。岛上信号偶尔不好，但信会到。</p>
+          <a class="btn btn--ghost" href="#contactForm" style="margin-top: 22px;">直接提问</a>
+        </div>
+        <div class="faq-list reveal" data-delay="1">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">岛上可以开车吗？<i>+</i></button>
+            <div class="faq-a"><p>可以，但岛上的路很窄，部分路段不适合自驾。更推荐租电动车或自行车，环岛公路沿线有 6 个充电点。节假日车辆上船需要提前预约。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">一天够玩吗？<i>+</i></button>
+            <div class="faq-a"><p>如果只想去一个海湾和旧港街，一天足够。但我们建议至少住两晚：一晚留给日落，一晚留给清晨。岛上的好，往往发生在游客离开之后。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">带宠物上岛需要注意什么？<i>+</i></button>
+            <div class="faq-a"><p>渡轮允许小型宠物在牵引绳或航空箱内登船。岛上部分礁石区和梯田不允许宠物进入，请留意路口标识。旺季住宿需提前确认是否接受宠物。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">台风天停航怎么办？<i>+</i></button>
+            <div class="faq-a"><p>停航信息会提前 6 小时在码头公告和本页更新。已购票可全额退款或改签。若你已经在岛上，请留在住处，不要前往海边或灯塔。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div>
+            <p class="eyebrow" style="color: rgba(247,241,228,.55)">SEE YOU AT THE PIER</p>
+            <h2>下一班船，<br><em>我们码头见。</em></h2>
+            <p>上船前记得吃早饭。海上的一个多小时，值得你放下手机。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--coral" href="routes.html">再挑一条路线</a>
+            <a class="btn btn--light" href="index.html">回到首页</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-mark" src="assets/img/logo.svg" alt="">
+            <span class="brand-name">屿见</span>
+          </a>
+          <p>一份关于海岛慢游的独立指南。<br>由岛民与创作者共同维护，<br>愿你在这里，遇见真正的海。</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>EXPLORE</h4>
+            <a href="routes.html">漫游路线</a>
+            <a href="places.html">岛上来处</a>
+            <a href="gallery.html">影像志</a>
+          </div>
+          <div class="footer-col">
+            <h4>ABOUT</h4>
+            <a href="about.html">关于屿见</a>
+            <a href="contact.html">上岛之前</a>
+            <a href="contact.html#faq">常见问题</a>
+          </div>
+          <div class="footer-col">
+            <h4>CONTACT</h4>
+            <p>hello@yujian.island</p>
+            <p>福建省 · 屿见岛</p>
+            <p>+86 0593 888 0216</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">屿见</div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> YUJIAN ISLAND · MADE FOR SLOW DAYS</span>
+        <a class="to-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

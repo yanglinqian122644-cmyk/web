@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img">
+  <defs>
+    <linearGradient id="sky-lighthouse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#243f52"/>
+      <stop offset=".55" stop-color="#4b6c78"/>
+      <stop offset="1" stop-color="#c98d6c"/>
+    </linearGradient>
+    <linearGradient id="sea-lighthouse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#315c62"/>
+      <stop offset="1" stop-color="#122f35"/>
+    </linearGradient>
+    <radialGradient id="glow-lighthouse">
+      <stop offset="0" stop-color="#f3b879" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f3b879" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain-lighthouse" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="23"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky-lighthouse)"/>
+  <circle cx="320" cy="285" r="187.20000000000002" fill="url(#glow-lighthouse)"/>
+  <circle cx="320" cy="285" r="72" fill="#ffe6bb" opacity=".95"/>
+  <path d="M -60 940 L -60 520.0 C 34.3 520.0, 34.3 482.6, 128.6 482.6 C 222.9 482.6, 222.9 445.7, 317.1 445.7 C 411.4 445.7, 411.4 472.5, 505.7 472.5 C 600.0 472.5, 600.0 436.0, 694.3 436.0 C 788.6 436.0, 788.6 485.1, 882.9 485.1 C 977.1 485.1, 977.1 475.7, 1071.4 475.7 C 1165.7 475.7, 1165.7 520.0, 1260.0 520.0 L 1260 940 Z" fill="#567477" opacity="0.6"/><path d="M -60 940 L -60 575.0 C 34.3 575.0, 34.3 562.2, 128.6 562.2 C 222.9 562.2, 222.9 513.2, 317.1 513.2 C 411.4 513.2, 411.4 533.9, 505.7 533.9 C 600.0 533.9, 600.0 535.5, 694.3 535.5 C 788.6 535.5, 788.6 543.6, 882.9 543.6 C 977.1 543.6, 977.1 544.3, 1071.4 544.3 C 1165.7 544.3, 1165.7 575.0, 1260.0 575.0 L 1260 940 Z" fill="#33555a" opacity="0.8"/>
+  <rect x="-20" y="600" width="1240" height="340" fill="url(#sea-lighthouse)"/>
+  <path d="M 358 620 q 79 -7 158 0 t 158 0" fill="none" stroke="#eef4e6" stroke-width="2.4" opacity="0.25"/><path d="M 611 659 q 80 -7 160 0 t 160 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.14"/><path d="M 451 684 q 125 -7 250 0 t 250 0" fill="none" stroke="#eef4e6" stroke-width="1.5" opacity="0.19"/><path d="M 200 705 q 124 -7 248 0 t 248 0" fill="none" stroke="#eef4e6" stroke-width="2.0" opacity="0.11"/><path d="M 412 791 q 43 -7 85 0 t 85 0" fill="none" stroke="#eef4e6" stroke-width="2.0" opacity="0.18"/><path d="M 123 838 q 50 -7 100 0 t 100 0" fill="none" stroke="#eef4e6" stroke-width="1.2" opacity="0.19"/><path d="M 762 847 q 94 -7 188 0 t 188 0" fill="none" stroke="#eef4e6" stroke-width="1.7" opacity="0.11"/><path d="M 476 836 q 42 -7 85 0 t 85 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.18"/><path d="M 549 875 q 40 -7 79 0 t 79 0" fill="none" stroke="#eef4e6" stroke-width="1.0" opacity="0.12"/><path d="M 819 1006 q 79 -7 157 0 t 157 0" fill="none" stroke="#eef4e6" stroke-width="1.0" opacity="0.11"/><path d="M 571 981 q 66 -7 133 0 t 133 0" fill="none" stroke="#eef4e6" stroke-width="2.0" opacity="0.17"/><path d="M 506 1018 q 134 -7 268 0 t 268 0" fill="none" stroke="#eef4e6" stroke-width="1.1" opacity="0.27"/><path d="M 204 1140 q 77 -7 154 0 t 154 0" fill="none" stroke="#eef4e6" stroke-width="2.4" opacity="0.15"/>
+  <g>
+      <path d="M 930 640 L 1010 640 L 1000 400 L 940 400 Z" fill="#f3e8d2"/>
+      <path d="M 938 400 L 1002 400 L 998 372 L 942 372 Z" fill="#ffcf8e"/>
+      <rect x="948" y="330" width="44" height="44" fill="#f7d49a"/>
+      <path d="M 940 330 L 1000 330 L 970 300 Z" fill="#223d42"/>
+      <rect x="966" y="316" width="8" height="16" fill="#223d42"/>
+      <rect x="952" y="470" width="20" height="26" fill="#2c5054" opacity=".7"/>
+      <rect x="962" y="532" width="26" height="26" fill="#2c5054" opacity=".55"/>
+      <path d="M 970 344 L 1200 260 L 1200 320 Z" fill="#ffcf8e" opacity=".16"/>
+      <path d="M 970 344 L 740 260 L 740 320 Z" fill="#ffcf8e" opacity=".12"/>
+    </g>
+  <path d="M -40 940 L -40 551.1245419667102 C 140 525.9426052193157, 300 614.1956005943939, 470 662 C 432 704, 352 764, 296 940 Z" fill="#0c252b" opacity=".96"/>
+  <path d="M 70 648 L 108.08000000000001 701.76 L 85.9936 699.52 L 101.2256 733.12 L 80.6624 729.76 L 90.944 760 L 49.056 760 L 59.337599999999995 729.76 L 38.7744 733.12 L 54.0064 699.52 L 31.919999999999995 701.76 Z" fill="#0c252b" opacity="0.9"/>
+  <rect width="1200" height="900" filter="url(#grain-lighthouse)" opacity=".55"/>
+</svg>
